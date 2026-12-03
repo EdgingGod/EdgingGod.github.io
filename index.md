@@ -17,6 +17,7 @@
 - [Charcter in Grid](15-charcter)
 - [Walket OOP](16-walker)
 - [OOP Fireworks](17-fireworks)
+-[connected nodes](18-nodes)
 ## Projects
 - [Interactive Scene Assignment](TIC-TAC-TOE)
 - [arrays and object noatation](array-object)
